@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Green Valley Simulator</title><link rel="stylesheet" href="./css/game.css"></head>
+<body><div id="hud">
+ <header><b>GREEN VALLEY</b><span id="chapter">Chapter 1 · First Furrows</span><span id="cash">₹25,000</span></header>
+ <section id="mission"><b id="missionTitle">The first furrows</b><div id="objective">Drive across three separate field rows with the plough attached.</div><small id="progress">Rows ploughed: 0 / 3</small></section>
+ <nav><button data-tool="plough" class="active">Plough</button><button data-tool="cultivate">Cultivate</button><button data-tool="seed">Seed</button><button data-tool="harvest">Harvest</button><button id="attach">Detach implement</button><button id="mapBtn">Map</button></nav>
+ <div id="hint">WASD / arrows to drive · E to operate · C to change camera</div>
+</div>
+<div id="map"><button id="closeMap">Close map</button><h2>Green Valley map</h2><p>Farm → Village → Mandi · River bridge · Forest track</p><div class="mapgrid"><span>🌾 Farm</span><span>🏘 Village</span><span>🏪 Mandi</span><span>🌊 River</span><span>🌲 Forest</span></div></div>
+<div id="touch"><div id="pad"><button data-drive="left">◀</button><button data-drive="forward">▲</button><button data-drive="back">▼</button><button data-drive="right">▶</button></div><button id="action">ACTION</button></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script><script type="module" src="./js/main.js"></script></body></html>
